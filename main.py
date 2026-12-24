@@ -1,7 +1,10 @@
 """Write the unsent text message to /output/entry.txt."""
 import os
 
-ENTRY = "I wish I had told you I missed you before you moved away."
+ENTRY = (
+    "hey, I still have your spare key and I keep almost texting you about it "
+    "just so you'd have a reason to come by"
+)
 
 
 def main() -> None:
